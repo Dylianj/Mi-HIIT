@@ -1,0 +1,6 @@
+{
+  "name": "Mi HIIT",
+  "description": "Entrenamiento HIIT offline-first con temporizador de precisión, rutinas de 30 min, variantes, audio/hápticos y seguimiento RPE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

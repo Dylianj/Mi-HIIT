@@ -1,0 +1,106 @@
+<resources>
+    <string name="app_name">Mi HIIT</string>
+    <string name="app_tagline">Precisión offline · 30 min</string>
+
+    <!-- Navigation -->
+    <string name="nav_routines">Rutinas</string>
+    <string name="nav_history">Historial</string>
+    <string name="nav_calendar">Agenda</string>
+
+    <!-- Common -->
+    <string name="action_start">Iniciar</string>
+    <string name="action_start_routine">Iniciar rutina</string>
+    <string name="action_pause">Pausar</string>
+    <string name="action_resume">Reanudar</string>
+    <string name="action_skip">Saltar</string>
+    <string name="action_previous">Anterior</string>
+    <string name="action_done_reps">Listo</string>
+    <string name="action_finish">Finalizar</string>
+    <string name="action_save_session">Guardar sesión</string>
+    <string name="action_discard">Descartar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="action_dismiss">Cerrar</string>
+    <string name="action_back">Volver</string>
+
+    <!-- Routines -->
+    <string name="routines_title">Entrenamientos</string>
+    <string name="routines_subtitle">3 protocolos exactos de 30 minutos</string>
+    <string name="routine_duration_badge">30 MIN</string>
+    <string name="routine_structure_title">Estructura del protocolo</string>
+    <string name="routine_block_mode_label">Modo bloques de barra</string>
+    <string name="mode_reps_60">Reps + 60s desc.</string>
+    <string name="mode_hiit_35_25">HIIT 35s / 25s</string>
+    <string name="machine_resistance_label">Resistencia / Inclinación (3–5%)</string>
+    <string name="machine_resistance_hint">Ej: Nv 6 · 4%</string>
+    <string name="audio_settings_title">Audio y feedback</string>
+    <string name="toggle_beeps">Beeps 3-2-1</string>
+    <string name="toggle_tts">Voz (TTS)</string>
+    <string name="toggle_haptics">Vibración</string>
+
+    <!-- Variants -->
+    <string name="variant_regression">Regresión</string>
+    <string name="variant_base">Base</string>
+    <string name="variant_progression">Progresión</string>
+
+    <!-- Timer Phases -->
+    <string name="phase_warmup">CALENTAMIENTO</string>
+    <string name="phase_work">INTENSO</string>
+    <string name="phase_rest">DESCANSO</string>
+    <string name="phase_active_recovery">RECUP. ACTIVA</string>
+    <string name="phase_block_transition">CAMBIO DE BARRA</string>
+    <string name="phase_cooldown">CALMA</string>
+    <string name="phase_paused">EN PAUSA</string>
+    <string name="phase_completed">COMPLETADO</string>
+    <string name="timer_next_prefix">Siguiente:</string>
+    <string name="timer_elapsed_label">Total</string>
+    <string name="timer_exit_title">¿Finalizar entrenamiento?</string>
+    <string name="timer_exit_message">Puedes guardar tu progreso parcial en el registro RPE o descartar la sesión.</string>
+    <string name="timer_save_partial">Ir a RPE</string>
+    <string name="timer_hardware_alert_title">Voltea la barra a Posición 2</string>
+    <string name="timer_hardware_alert_body">Verifica anclajes y seguros antes de iniciar empuje/core. Hidrátate.</string>
+    <string name="timer_reps_log_title">Registro rápido</string>
+    <string name="timer_reps_label">Reps</string>
+    <string name="timer_weight_label">Peso (kg)</string>
+    <string name="timer_notification_channel_name">Temporizador HIIT</string>
+    <string name="timer_notification_channel_desc">Estado activo del entrenamiento y controles rápidos</string>
+    <string name="timer_notification_pause">Pausar</string>
+    <string name="timer_notification_resume">Reanudar</string>
+    <string name="timer_notification_stop">Detener</string>
+    <string name="audio_focus_lost_banner">Audio en pausa por otra app · Toca para reanudar o continúa en silencio.</string>
+    <string name="permission_notifications_hint">Activa notificaciones para ver el temporizador en segundo plano.</string>
+
+    <!-- RPE Screen -->
+    <string name="rpe_title">Registro RPE</string>
+    <string name="rpe_subtitle">Meta recomendada: 8 / 10 (esfuerzo alto controlado)</string>
+    <string name="rpe_score_label">Percepción de esfuerzo</string>
+    <string name="rpe_target_badge">Meta 8</string>
+    <string name="rpe_notes_label">Notas de sesión</string>
+    <string name="rpe_notes_hint">Sensaciones, agarre, ajuste de máquina...</string>
+    <string name="rpe_summary_duration">Duración</string>
+    <string name="rpe_summary_status">Estado</string>
+    <string name="rpe_status_complete">Completa</string>
+    <string name="rpe_status_partial">Parcial</string>
+    <string name="rpe_logs_title">Ejercicios registrados</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Historial</string>
+    <string name="history_subtitle">Sesiones locales y progreso de barra / isométricos</string>
+    <string name="history_filter_all">Todas</string>
+    <string name="history_filter_bar">Barra</string>
+    <string name="history_empty_title">Sin sesiones guardadas</string>
+    <string name="history_empty_body">Completa tu primera rutina de 30 minutos para registrar RPE, reps y progresión de isométricos.</string>
+    <string name="history_bar_section">Progreso Barra e Isométricos</string>
+    <string name="history_bar_empty">Completa una sesión de Barra Multifuncional o isométricos para ver tus mejores marcas.</string>
+    <string name="history_sessions_section">Sesiones recientes</string>
+    <string name="history_delete_cd">Eliminar sesión</string>
+
+    <!-- Calendar Screen -->
+    <string name="calendar_title">Agenda Semanal</string>
+    <string name="calendar_subtitle">Sugerencia: días no consecutivos para máxima recuperación</string>
+    <string name="calendar_streak_label">Sesiones esta semana</string>
+    <string name="calendar_next_recommended">Próximo día sugerido</string>
+    <string name="calendar_legend_done">Entrenado</string>
+    <string name="calendar_legend_suggested">Sugerido</string>
+    <string name="calendar_legend_rest">Recuperación</string>
+</resources>
