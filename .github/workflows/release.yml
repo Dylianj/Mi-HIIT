@@ -20,17 +20,16 @@ jobs:
           java-version: '21'
 
       - name: Decode Keystore
-        run: echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 -d > app/release.keystore
+        run: echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 -d > my-upload-key.jks
 
       - name: Build Signed Release APK
         env:
-          APP_VERSION_NAME: ${{ github.ref_name }}
           APP_VERSION_CODE: ${{ github.run_number }}
-          SIGNING_KEYSTORE_PATH: release.keystore
-          SIGNING_STORE_PASSWORD: ${{ secrets.SIGNING_STORE_PASSWORD }}
-          SIGNING_KEY_ALIAS: ${{ secrets.SIGNING_KEY_ALIAS }}
-          SIGNING_KEY_PASSWORD: ${{ secrets.SIGNING_KEY_PASSWORD }}
+          KEYSTORE_PATH: ${{ github.workspace }}/my-upload-key.jks
+          STORE_PASSWORD: ${{ secrets.SIGNING_STORE_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.SIGNING_KEY_PASSWORD }}
         run: |
+          export APP_VERSION_NAME="${GITHUB_REF_NAME#v}"
           chmod +x gradlew
           ./gradlew assembleRelease
 
